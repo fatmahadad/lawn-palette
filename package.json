@@ -1,0 +1,11 @@
+{
+  "name": "lawn-palette",
+  "version": "1.0.0",
+  "description": "A desktop colour tool: one colour in, a full strip of shades out, and an honest contrast reading between any two colours.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
