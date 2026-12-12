@@ -1,5 +1,7 @@
 # Lawn — لون
 
+![lawn-palette screenshot](screenshot.png)
+
 A desktop colour tool: one colour in, a strip of eleven shades out, and an honest WCAG contrast reading with the AA and AAA levels marked pass or fail.
 
 - **Tech:** HTML, CSS, JavaScript, Electron
